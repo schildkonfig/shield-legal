@@ -8,7 +8,7 @@ Diese AGB gelten für die Nutzung des Discord-Bots „Shield“, des Web-Dashboa
 
 ## 2. Leistung
 
-Shield stellt Funktionen zur Moderation, zum Schutz und zur Verwaltung von Discord-Servern bereit. Der Funktionsumfang der kostenlosen Nutzung und der Pläne ergibt sich aus der Preisübersicht im Dashboard. Wir dürfen Funktionen weiterentwickeln, ändern oder einstellen, soweit der Kern der gebuchten Leistung erhalten bleibt. Eine Verfügbarkeit von 100 % wird nicht geschuldet; wir bemühen uns um einen durchgehenden Betrieb und informieren über Störungen auf der Status-Seite.
+Shield stellt Funktionen zur Moderation, zum Schutz und zur Verwaltung von Discord-Servern bereit. Der Funktionsumfang der kostenlosen Nutzung und der Pläne ergibt sich aus der Preisübersicht im Dashboard. Kostenpflichtige Pläne werden pro Account gebucht und im Dashboard mit Servern verknüpft: Pro mit einem Server, Enterprise mit bis zu fünf Servern. Die Plan-Funktionen, das KI-Kontingent und die übrigen Limits gelten je verknüpftem Server; eine Verknüpfung kann im Dashboard gelöst und auf einen anderen Server übertragen werden. Wir dürfen Funktionen weiterentwickeln, ändern oder einstellen, soweit der Kern der gebuchten Leistung erhalten bleibt. Eine Verfügbarkeit von 100 % wird nicht geschuldet; wir bemühen uns um einen durchgehenden Betrieb und informieren über Störungen auf der Status-Seite.
 
 ## 3. Vertragsschluss, Laufzeit, Kündigung
 
@@ -28,7 +28,7 @@ Du nutzt Shield nur im Einklang mit den Nutzungsbedingungen und Community-Richtl
 
 ## 7. KI-Funktionen und Token
 
-KI-Funktionen werden durch ein Kontingent (Token) begrenzt, das im Plan enthalten ist oder als Paket nachgekauft werden kann. Gekaufte Token verfallen nicht, sind aber an den Server gebunden und nicht übertragbar. KI-Entscheidungen sind Empfehlungen; die Verantwortung für Moderationsmaßnahmen liegt beim Moderationsteam des Servers. Wir übernehmen keine Gewähr für die inhaltliche Richtigkeit von KI-Ausgaben.
+KI-Funktionen werden durch ein monatliches Kontingent (Token) je Server begrenzt, das im Plan enthalten ist oder als Paket nachgekauft werden kann; die Höhe je Plan ergibt sich aus der Preisübersicht. Funktionen, die auf dem größeren KI-Modell laufen (Mitglieder-Profile und Profil-Fragen, Briefings, Zusammenfassungen, Server-Vorlagen, Level-Rollen, Embed-Texte), dürfen zusammen höchstens 20 % des Kontingents eines Servers (Monatsbudget zuzüglich gekaufter Token) verbrauchen; KI-Moderation und Übersetzungen können das gesamte Kontingent nutzen. Diese Aufteilung wird im Dashboard angezeigt. Ist ein Kontingent aufgebraucht, pausieren die betroffenen KI-Funktionen bis zum Monatswechsel oder bis Token nachgekauft werden; nicht genutzte Token des Monatskontingents verfallen mit Ablauf des Monats und werden nicht erstattet. Gekaufte Token verfallen nicht, sind aber an den Server gebunden und nicht übertragbar. Wir dürfen die eingesetzten KI-Modelle und die Aufteilung des Kontingents anpassen, wenn sich das Angebot oder die Preise des KI-Anbieters ändern; eine Verringerung des im Plan enthaltenen Kontingents kündigen wir nach Ziffer 11 an. KI-Entscheidungen sind Empfehlungen; die Verantwortung für Moderationsmaßnahmen liegt beim Moderationsteam des Servers. Wir übernehmen keine Gewähr für die inhaltliche Richtigkeit von KI-Ausgaben.
 
 ## 8. Empfehlungsprogramm
 
@@ -63,7 +63,7 @@ These terms apply to the use of the Discord bot “Shield”, the web dashboard 
 
 ## 2. Service
 
-Shield provides features for moderating, protecting and managing Discord servers. The scope of the free tier and of the plans follows from the pricing overview in the dashboard. We may develop, change or discontinue features as long as the core of the booked service remains. 100 % availability is not owed; we strive for continuous operation and report incidents on the status page.
+Shield provides features for moderating, protecting and managing Discord servers. The scope of the free tier and of the plans follows from the pricing overview in the dashboard. Paid plans are booked per account and linked to servers in the dashboard: Pro to one server, Enterprise to up to five servers. Plan features, the AI allowance and the other limits apply per linked server; a link can be removed in the dashboard and moved to another server. We may develop, change or discontinue features as long as the core of the booked service remains. 100 % availability is not owed; we strive for continuous operation and report incidents on the status page.
 
 ## 3. Contract, term, cancellation
 
@@ -83,7 +83,7 @@ You use Shield only in line with Discord's Terms of Service and Community Guidel
 
 ## 7. AI features and tokens
 
-AI features are limited by a quota (tokens) that is included in the plan or can be bought as a pack. Purchased tokens do not expire but are bound to the server and not transferable. AI decisions are recommendations; the server's moderation team remains responsible for moderation actions. We do not guarantee the accuracy of AI output.
+AI features are limited by a monthly allowance (tokens) per server that is included in the plan or can be bought as a pack; the amount per plan follows from the pricing overview. Features that run on the larger AI model (member profiles and profile questions, briefings, summaries, server templates, level roles, embed texts) may together use at most 20 % of a server's allowance (monthly budget plus purchased tokens); AI moderation and translations can use the whole allowance. This split is shown in the dashboard. Once an allowance is used up, the affected AI features pause until the next month or until tokens are purchased; unused tokens of the monthly allowance expire at the end of the month and are not refunded. Purchased tokens do not expire but are bound to the server and not transferable. We may change the AI models used and the split of the allowance if the AI provider's offering or prices change; a reduction of the allowance included in a plan is announced under section 11. AI decisions are recommendations; the server's moderation team remains responsible for moderation actions. We do not guarantee the accuracy of AI output.
 
 ## 8. Referral programme
 
