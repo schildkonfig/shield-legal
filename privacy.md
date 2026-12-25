@@ -56,7 +56,7 @@ Der Bot schickt dir Direktnachrichten nur in diesen Fällen: Moderationsmaßnahm
 
 ## Website, Hosting und Besucherstatistik
 
-Die Anwendung läuft auf Servern von Hostinger International Ltd. im Rechenzentrum Düsseldorf, Deutschland; Datenbank und Backups liegen ebenfalls dort. Beim Aufruf verarbeitet der Server Verbindungsdaten (IP-Adresse, Zeitpunkt, aufgerufene Adresse, Browser) in Protokollen, die nach spätestens 14 Tagen gelöscht werden. Für die Besucherstatistik der öffentlichen Seiten speichern wir eine gekürzte, nicht rückführbare Kennung für 40 Tage sowie Tageszahlen für 90 Tage; es werden keine Drittanbieter-Cookies, kein Fingerprinting und keine Werbenetzwerke eingesetzt. Sprache und Design-Einstellung werden nur in deinem Browser gespeichert.
+Die Anwendung läuft auf Servern von Hostinger International Ltd. im Rechenzentrum Düsseldorf, Deutschland; Datenbank und Backups liegen ebenfalls dort. Beim Aufruf verarbeitet der Server Verbindungsdaten (IP-Adresse, Zeitpunkt, aufgerufene Adresse, Browser), um die Seite auszuliefern und missbräuchliche Anfrageraten zu begrenzen; die IP-Adresse wird für das Ratenlimit wenige Minuten vorgehalten und nicht in unseren Anwendungs-Logs gespeichert. Für die Besucherstatistik der öffentlichen Seiten speichern wir eine gekürzte, nicht rückführbare Kennung für 40 Tage sowie Tageszahlen für 90 Tage; es werden keine Drittanbieter-Cookies, kein Fingerprinting und keine Werbenetzwerke eingesetzt. Sprache und Design-Einstellung werden nur in deinem Browser gespeichert.
 
 ## Empfänger und Drittländer
 
@@ -64,7 +64,7 @@ Empfänger deiner Daten sind Discord Inc. (USA, als Plattform; es gelten die Dat
 
 ## Speicherdauer im Überblick
 
-Sitzung: 7 Tage. Konto- und Server-Daten: bis zur Löschung des Kontos bzw. bis der Bot den Server verlässt (Server-Daten werden dann innerhalb von 30 Tagen gelöscht). Nachrichten-Protokoll: 7/90/365 Tage je nach Plan. Ereignis-Protokoll: 180 Tage. Statistik-Tageswerte: 400 Tage. Präsenz-Stichproben: 7/30/90 Tage je nach Plan. Besucherstatistik: 40 bzw. 90 Tage. Server-Logs des Hostings: 14 Tage. Rechnungsbelege: 10 Jahre. Sperrlisten-Einträge: bis zur Aufhebung.
+Sitzung: 7 Tage. Konto- und Server-Daten: bis zur Löschung des Kontos bzw. bis der Bot den Server verlässt (Server-Daten werden dann innerhalb von 30 Tagen gelöscht). Nachrichten-Protokoll: 7/90/365 Tage je nach Plan. Ereignis-Protokoll: 180 Tage. Statistik-Tageswerte: 400 Tage. Präsenz-Stichproben: 7/30/90 Tage je nach Plan. Besucherstatistik: 40 bzw. 90 Tage. IP-Adressen: Minuten (nur Ratenlimit). Rechnungsbelege: 10 Jahre. Sperrlisten-Einträge: bis zur Aufhebung.
 
 ## Deine Rechte
 
@@ -139,7 +139,7 @@ The bot only sends you direct messages in these cases: moderation actions agains
 
 ## Website, hosting and visitor statistics
 
-The application runs on servers of Hostinger International Ltd. in the Düsseldorf, Germany data centre; the database and backups are stored there as well. When you visit, the server processes connection data (IP address, time, requested address, browser) in logs that are deleted after at most 14 days. For the visitor statistics of the public pages we store a truncated, non-reversible identifier for 40 days and daily counts for 90 days; no third-party cookies, fingerprinting or ad networks are used. Language and theme settings are stored only in your browser.
+The application runs on servers of Hostinger International Ltd. in the Düsseldorf, Germany data centre; the database and backups are stored there as well. When you visit, the server processes connection data (IP address, time, requested address, browser) to deliver the page and to limit abusive request rates; the IP address is kept for a few minutes for the rate limit and is not stored in our application logs. For the visitor statistics of the public pages we store a truncated, non-reversible identifier for 40 days and daily counts for 90 days; no third-party cookies, fingerprinting or ad networks are used. Language and theme settings are stored only in your browser.
 
 ## Recipients and third countries
 
@@ -147,7 +147,7 @@ Recipients of your data are Discord Inc. (USA, as the platform; Discord's privac
 
 ## Retention at a glance
 
-Session: 7 days. Account and server data: until the account is deleted or the bot leaves the server (server data is then deleted within 30 days). Message log: 7/90/365 days depending on the plan. Event log: 180 days. Daily statistics: 400 days. Presence samples: 7/30/90 days depending on the plan. Visitor statistics: 40 or 90 days. Hosting server logs: 14 days. Invoices: 10 years. Ban list entries: until lifted.
+Session: 7 days. Account and server data: until the account is deleted or the bot leaves the server (server data is then deleted within 30 days). Message log: 7/90/365 days depending on the plan. Event log: 180 days. Daily statistics: 400 days. Presence samples: 7/30/90 days depending on the plan. Visitor statistics: 40 or 90 days. IP addresses: minutes (rate limit only). Invoices: 10 years. Ban list entries: until lifted.
 
 ## Your rights
 
